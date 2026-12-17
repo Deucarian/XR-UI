@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.xr-ui",
-  "displayName": "Deucarian XR UI",
+  "displayName": "KernKit XR UI",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "xr-world-ui-controls"
