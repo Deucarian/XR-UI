@@ -1,4 +1,4 @@
-# Deucarian XR UI
+# KernKit XR UI
 
 ## Asset selection and project defaults
 
@@ -6,9 +6,9 @@ XR UI shows the effective global button settings even when no project override e
 
 ## What this is
 
-Deucarian XR UI provides standalone XR-ready uGUI controls for Deucarian Unity projects. The package centers on press-gated controls: hover and proximity can show feedback, but activation happens only after the configured press depth is reached.
+KernKit XR UI provides standalone XR-ready uGUI controls for KernKits for Unity projects. The package centers on press-gated controls: hover and proximity can show feedback, but activation happens only after the configured press depth is reached.
 
-The core package has neutral built-in colors and settings. Install `com.deucarian.xr-ui.theming-integration` when a project wants Deucarian Theming to drive the XR UI palette.
+The core package has neutral built-in colors and settings. Install `com.deucarian.xr-ui.theming-integration` when a project wants KernKit Theming to drive the XR UI palette.
 
 Package ID: `com.deucarian.xr-ui`
 
@@ -27,7 +27,7 @@ fallbacks; they are not another required brand-authoring step.
 ## When to use it
 
 - You need XR-ready buttons, toggles, sliders, dropdown/input press targets, and world-space uGUI helpers.
-- You want XRI poke affordance helpers without coupling the project to Deucarian Theming.
+- You want XRI poke affordance helpers without coupling the project to KernKit Theming.
 - You need runtime hooks for event camera, head transform, settings, and automatic feedback installation.
 
 ## When not to use it
@@ -56,7 +56,7 @@ Requires Unity `2022.3` or newer.
 
 ## 60-second quick start
 
-1. Install the package through Unity Package Manager or the Deucarian Package Installer.
+1. Install the package through Unity Package Manager or KernKit Package Installer.
 2. Import the `Pressable Controls` sample.
 3. Add `XrUiPressableControlsSample` from the imported sample to an empty GameObject in a scene with an XR Origin.
 4. Assign a world-space canvas event camera through `XrUiRuntimeServices` if your project does not use `Camera.main`.
@@ -116,11 +116,11 @@ Works with:
 
 Optional integrations:
 
-- `com.deucarian.xr-ui.theming-integration` maps Deucarian Theming color roles into XR UI palettes.
+- `com.deucarian.xr-ui.theming-integration` maps KernKit Theming color roles into XR UI palettes.
 
 Does not own:
 
-- Deucarian Theming's color role source of truth.
+- KernKit Theming's color role source of truth.
 - App-specific XR interaction flows.
 - Generic input frameworks.
 - Diagnostics dashboards.
