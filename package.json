@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.xr-ui",
   "version": "0.4.0",
-  "displayName": "Deucarian XR UI",
+  "displayName": "KernKit XR UI",
   "description": "Standalone XR-ready uGUI pressable controls, world canvas helpers, poke affordances, and neutral visual settings.",
   "unity": "2022.3",
   "author": {
@@ -12,7 +12,7 @@
     "url": "git+https://github.com/Deucarian/XR-UI.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "xr",
     "ui",
     "ugui",
@@ -31,7 +31,7 @@
   "samples": [
     {
       "displayName": "Pressable Controls",
-      "description": "Runtime-created uGUI examples for Deucarian XR UI buttons, toggles, sliders, and dropdowns.",
+      "description": "Runtime-created uGUI examples for KernKit XR UI buttons, toggles, sliders, and dropdowns.",
       "path": "Samples~/Pressable Controls"
     },
     {
